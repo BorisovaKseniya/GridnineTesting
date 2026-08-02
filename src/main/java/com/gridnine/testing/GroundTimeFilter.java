@@ -2,12 +2,11 @@ package com.gridnine.testing;
 
 import java.time.Duration;
 import java.time.LocalDateTime;
-import java.time.temporal.ChronoUnit;
-import java.time.temporal.Temporal;
-import java.time.temporal.TemporalUnit;
 
-public class GroundtTimeFilter implements FlightFilter{
-
+/**
+ * Filters out flights with total ground time exceeding two hours.
+ */
+public class GroundTimeFilter implements FlightFilter{
     @Override
     public boolean test(Flight flight){
         Duration totalGroundTime = Duration.ZERO;
